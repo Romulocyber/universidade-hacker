@@ -18,6 +18,7 @@ Sair do zero e chegar a um nível profissional, com prática consistente e const
 
 ## 📓 Registros
 - [2026-12-15 — Montagem do laboratório de pentest](registros/2026-12-15-laboratorio-montado.md)
+- [2026-12-15 — Meu primeiro acesso: do reconhecimento ao root](registros/2026-12-15-primeiro-acesso-vsftpd.md)
 
 ---
 
